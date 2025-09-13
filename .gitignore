@@ -1,0 +1,19 @@
+# Ignore binaries and output files
+bin/
+*.exe
+*.o
+*.obj
+
+# Backup and temporary files
+*~
+*.bak
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+.vscode/
+.idea/
+*.code-workspace
